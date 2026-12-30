@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sense Drift · A word through time</title><link rel="stylesheet" href="style.css"><link rel="icon" href="mark.svg"></head>
+<body><main><header><strong><img alt="" width="34" height="34" src="mark.svg">Sense Drift</strong><button id="reset">Reset</button></header>
+<h1>A word through time</h1><p>Group a word’s contexts into provisional meanings and compare their proportions across periods. Switch words or paste your own dated lines.</p><div class="grid"><section id="inputs"><label for="target">Target word</label><input id="target" value="mouse">
+<label for="lines">Illustrative usages · year | sentence</label><textarea spellcheck="false" rows="7" id="lines">1950 | mouse ate cheese
+1950 | hungry mouse ate grain
+1980 | mouse ate bread
+1980 | mouse click on screen
+2010 | click the mouse
+2010 | mouse click to open</textarea><div class="row"><button id="change" class="primary">Try cloud</button><button id="export">Save JSON</button></div></section><section id="panel" aria-live="polite"><h2 id="headline"></h2><div id="output"></div></section></div><details><summary>Method and limitations</summary><p>Online clustering uses cosine similarity over binary sets of nearby words, creates a new group below a 0.2 threshold and aggregates assignments by period. The chart is normalized within each period. It accepts up to 250 short contexts and six provisional senses. The dated illustrations are invented and do not represent historical measurements. Results are sensitive to input order and vocabulary. Official evaluation needs the full supplied corpus and task-specific formatting.</p></details></main><script type="module" src="app.mjs"></script></body></html>

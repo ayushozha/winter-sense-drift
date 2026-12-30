@@ -1,0 +1,17 @@
+{
+  "name": "winter-sense-drift",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Group a word’s contexts into provisional meanings and compare their proportions across periods. Switch words or paste your own dated lines.",
+  "homepage": "https://winterlabs.srv1165436.hstgr.cloud/sense-drift/",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test projects/sense-drift/model.test.mjs",
+    "start": "python -m http.server 8090 --bind 127.0.0.1 --directory dist",
+    "e2e": "python test/flows.py sense-drift"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Sense Drift",
+  "pitch": "Group a word’s contexts into provisional meanings and compare their proportions across periods. Switch words or paste your own dated lines.",
+  "event": "SemEval 2027 Task 3 · Semantic Change Across Multiple Time Periods",
+  "eventUrl": "https://www.changeiskey.org/event/2027-semeval/",
+  "film": true
+}
