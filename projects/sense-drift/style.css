@@ -1,0 +1,41 @@
+:root{--paper:#ffefe5;--ink:#382126;--signal:#ae204f;--accent:#f8bc48}
+*{box-sizing:border-box}
+html{background:var(--paper);color:var(--ink);font:17px/1.48 "Segoe UI",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+body,h1,h2,p{margin:0}
+main{width:min(1180px,92vw);margin:auto;padding-bottom:50px}
+header,header strong,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{height:82px;border-bottom:1px solid var(--ink);margin-bottom:35px}
+header strong{letter-spacing:-.045em;font-size:25px}
+h1{font:600 clamp(40px,5vw,76px)/1.03 Georgia,serif;letter-spacing:-.055em}
+h2{font-size:22px;line-height:1.25;letter-spacing:-.035em}
+h1+p{margin:16px 0 28px;max-width:68ch}
+button,textarea,input,select{font:inherit;color:inherit;max-width:100%;min-width:0;background:none;border:1px solid currentColor;padding:10px 14px;border-radius:6px}
+textarea{display:block;resize:vertical;line-height:1.55;width:100%;margin:9px 0 18px}
+button{cursor:pointer;min-height:44px;font-weight:650}
+button:hover{box-shadow:0 0 0 2px var(--signal)}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--signal);outline-offset:3px}
+.primary,button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+#reset{font-size:15px;padding:6px 18px;border-radius:40px}
+.grid{display:grid;grid-template-columns:1fr 1.65fr;gap:5%;align-items:start}
+.grid>*{min-width:0}
+small,label,summary{font-size:.88rem;font-weight:600}
+details{margin-top:32px;padding-top:16px;border-top:1px solid}
+summary{cursor:pointer}
+details p{margin-top:12px;max-width:77ch}
+a{color:inherit;text-underline-offset:.2em}
+[hidden]{display:none!important}
+@media(max-width:800px){header{height:68px;margin-bottom:24px}.grid{grid-template-columns:1fr;gap:24px}.row{flex-wrap:wrap}html{font-size:16px}}
+
+#inputs input,#inputs select,#inputs textarea{width:100%;margin:5px 0 17px;background:#ffffff5c}
+#panel{overflow-wrap:anywhere}
+#output{margin-top:18px}
+h2{font-size:clamp(24px,2.4vw,39px)}
+#inputs .row{justify-content:start;flex-wrap:wrap}
+#panel{padding:28px;background:#fffbf2;border-radius:6px}
+#lines{font:15px/1.55 monospace}
+.band{display:flex;align-items:center;gap:15px;margin-bottom:15px;font-size:19px}
+.band div{display:flex;flex:1;height:44px}
+.band div i{border-right:2px solid white}
+.key{display:flex;align-items:center;gap:9px;padding:9px 0}
+.key i{width:18px;height:18px;border-radius:50%;flex:none}
+#output>p{font-size:.9rem;margin-top:22px}
